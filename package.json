@@ -1,0 +1,10 @@
+{
+  "name": "duplicate-file-report",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only duplicate file reports using SHA-256, without dependencies.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
